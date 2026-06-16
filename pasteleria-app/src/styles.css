@@ -1,0 +1,23 @@
+@import "@angular/material/prebuilt-themes/indigo-pink.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-cereza: #E63946;
+  --color-cereza-hover: #C1121F;
+  --color-fondo: #F9F9F9;
+  --color-texto: #333333;
+  --color-verde-suave: #A8E6CF;
+  --color-rojo-suave: #FF8A80;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: Roboto, "Helvetica Neue", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
